@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Runtime data (local database)
+data/
+
+# Environment config
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

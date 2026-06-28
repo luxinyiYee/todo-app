@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>待办事项</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📋 待办事项</h1>
+    <form id="add-form">
+      <input type="text" id="task-input" placeholder="输入新任务..." autocomplete="off" maxlength="200">
+      <button type="submit">添加</button>
+    </form>
+    <ul id="task-list"></ul>
+    <p id="counter">暂无任务</p>
+  </div>
+</body>
+</html>
